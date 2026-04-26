@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <link rel="stylesheet" href="styles/style.css"/>
+  <title>Hello, World!</title>
+</head>
+<body>
+  <h1>
+    Hello, World!
+  </h1>
+</body>
+</html>
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Date Invitation</title>
+    <style>
+        .button {
+            padding: 10px 20px;
+            font-size: 20px;
+            cursor: pointer;
+        }
+        #yes {
+            transition: transform 0.2s;
+        }
+        #no {
+            position: absolute;
+            top: 50%; 
+            left: 50%; 
+            transform: translate(-50%, -50%);
+        }
+    </style>
+</head>
+<body>
+    <h1>Do you want to go on a date with me?</h1>
+    <button id="yes" class="button">Yes</button>
+    <button id="no" class="button" onclick="moveNo()">No</button>
+
+    <script>
+        function moveNo() {
+            var noButton = document.getElementById("no");
+            noButton.style.position = "absolute";
+            noButton.style.top = Math.random() * 90 + "%"; // Random position
+            noButton.style.left = Math.random() * 90 + "%"; // Random position
+        }
+
+        document.getElementById("yes").onclick = function() {
+            alert("See you tonight, gorgeous!\n\nFrom your lover Ramyyy");
+        };
+    </script>
+</body>
+</html>
+```
+
